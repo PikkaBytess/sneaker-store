@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sneakers</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <nav class="side-menu" id="sideMenu">
+      <ul>
+        <li>Collections</li>
+        <li>Men</li>
+        <li>Women</li>
+        <li>About</li>
+        <li>Contact</li>
+      </ul>
+    </nav>
+
+    <header class="top-bar">
+      <button class="menu-btn" id="menuBtn">☰</button>
+      <h1>sneakers</h1>
+      <div class="icons">
+        🛒 <span id="cartCount">0</span>
+        👤
+      </div>
+    </header>
+
+    <div class="slider">
+      <img id="productImage" src="assets/Shoe1.jpg" alt="Shoe" />
+      <button class="slide-btn left" id="prev">‹</button>
+      <button class="slide-btn right" id="next">›</button>
+    </div>
+
+    <section class="content">
+      <p class="company">SNEAKER COMPANY</p>
+      <h2>Fall Limited Edition Sneakers</h2>
+      <p class="description">
+        These low-profile sneakers are your perfect casual wear companion.
+        Featuring a durable rubber outer sole.
+      </p>
+
+      <div class="price">
+        <span class="current">$125.00</span>
+        <span class="discount">50%</span>
+        <span class="old">$250.00</span>
+      </div>
+
+      <div class="quantity">
+        <button id="minus">−</button>
+        <span id="qty">0</span>
+        <button id="plus">+</button>
+      </div>
+
+      <button class="add-cart">🛒 Add to cart</button>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
